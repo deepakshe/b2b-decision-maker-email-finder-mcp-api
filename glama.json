@@ -1,0 +1,8 @@
+{
+  "$schema": "https://glama.ai/mcp/schemas/server.json",
+  "maintainers": [
+    "deepakshe"
+  ],
+  "name": "b2b-decision-maker-email-finder-mcp-api",
+  "description": "Resolve verified corporate emails for C-level executives, founders, and VPs. Tests RFC pattern permutations ({first}.{last}, {first}) against live mailservers."
+}
